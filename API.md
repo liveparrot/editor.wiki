@@ -68,12 +68,6 @@ Draws the default view of the block container
 
 `resetBlockElement()`
 
-`insertAndFocusNewBlock()`
-
-`focusOnBlock({index, setCaretToInitialPositon}: {index: number, setCaretToInitialPositon?: boolean})`
-
-`removeNextBlock()`
-
 `shouldAddToPreviousList(sanitizedInputHTML: string)`
 
 ## Private Functions
@@ -138,3 +132,19 @@ Initialize the default parameters set to the class properties.
 `__onDispatchMasterEvent(e: KeyboardEvent)`
 
 Helps to dispatch a custom event that the window/document can subscribe to. This event will be called whenever a `keydown` is started.
+
+# `BaseBlockHelper` Class
+
+## Class Variables
+
+`api: API`
+
+## Public Functions
+
+`moveCursorToEnd(el: HTMLElement)`
+
+`insertAndFocusNewBlock()`
+
+`focusOnBlock({index, setCaretToInitialPositon}: {index: number, setCaretToInitialPositon?: boolean})`
+
+`removeNextBlock()`
