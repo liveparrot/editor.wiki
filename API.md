@@ -29,7 +29,52 @@
 
 ## Public Functions
 
+`checkAndParseBlockMarkdown(e: KeyboardEvent): boolean`
 
+Performs some validation rules of whether should parse to a block markdown.
+
+`checkAndParseInlineMarkdown(keyCode: string): boolean`
+
+`checkAndClearMarkdown(keyCode: string): boolean`
+
+`checkAndClearZeroWidthCharacter(element: HTMLElement): boolean`
+
+Removes any zero width special character if found. Use this function in a keyup event.
+
+It manipulated the value of the element by resetting the innerHTML
+
+
+`parseBlockMarkdown(value?: string, config?: MarkdownParserConfig)`
+
+`parseInlineMarkdown()`
+
+`getActiveElement(): HTMLElement | null`
+
+`getCurrentListItem(childClass: string = `cdx-list__item`): HTMLElement | null`
+
+`getCurrentListItemIndex(listElement: HTMLElement, selectedListItemNode: HTMLElement): number`
+
+`getAccurateCaretPos(): CaretAccuratePosition`
+
+`toggleNeutralCallbacks(e: KeyboardEvent)`
+
+`toggleShiftKey(e: KeyboardEvent)`
+
+`moveCursorToEnd(el: HTMLElement)`
+
+`drawDefaultView(): HTMLElement`
+
+Draws the default view of the block container
+
+`resetBlockElement()`
+
+`insertAndFocusNewBlock()`
+
+`focusOnBlock({index, setCaretToInitialPositon}: {index: number, setCaretToInitialPositon?: boolean})`
+
+`removeNextBlock()`
+
+`shouldAddToPreviousList(sanitizedInputHTML: string)`
 
 ## Private Functions
 
